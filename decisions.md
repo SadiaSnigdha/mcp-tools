@@ -25,7 +25,7 @@ Roll 1513
 **Choice:** (b). `find_notices(question, max_results=3)`: Bangla/Banglish/English question in, at most 5 short matches out (id, title, date, source, trust, snippet, `replaced_by`). `get_notice(notice_id)`: one notice in full; it accepts `213`, `২১৩` or `IIT-2026-213`. `publish_notice(title, text, access, replaces)`: faculty only. `search_notices` keeps the starter's inputs and record shape (README rule 2, `nightly.py`). I removed `get_all_notices` (dumped every notice, faculty-only ones included, far over the budget) and `notices` (search, publish **and delete** in one tool).
 
 **Cost:** a script that called `get_all_notices` or `notices` now gets "unknown tool".
-**I would change it if:** my card had never_break. Then I would keep both as deprecated, read-only tools, which is what I built for roll 1513 before I was given the right roll.
+**I would change it if:** my card had never_break. Then I would keep both as deprecated, read-only tools.
 
 ### 2. Publish yes, delete never: an append-only notice board
 **Options:** (a) publish and delete, both faculty only; (b) no writes at all; (c) publish only, where a correction is a new notice that `replaces` the old one.
